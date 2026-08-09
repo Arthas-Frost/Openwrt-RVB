@@ -1,0 +1,9 @@
+arch/riscv/include/asm/bitops.h
+arch/riscv/include/asm/bitops/zbb.h
+arch/riscv/include/asm/checksum.h
+arch/riscv/lib/Makefile
+arch/riscv/lib/csum.c
+include/asm-generic/checksum.h
+lib/Makefile
+lib/checksum_benchmark.c
+lib/zbb_bitmap_benchmark.c
